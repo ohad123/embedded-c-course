@@ -1,8 +1,8 @@
 # Microcontroller Embedded C Programming
 
-Personal backup of the projects I wrote while taking the Udemy course
-"Microcontroller Embedded C Programming" (2025-2026), targeting STM32
-(Nucleo-H723ZG) with STM32CubeIDE.
+Embedded C projects for STM32 microcontrollers, written in C with
+STM32CubeIDE and targeting the Nucleo-H723ZG board. The projects progress
+from C fundamentals to direct register-level GPIO programming.
 
 ## Projects (`My_workspace/target/`)
 
@@ -16,6 +16,4 @@ Personal backup of the projects I wrote while taking the Udemy course
 - `keypad` - matrix keypad interfacing
 - `led_on` - turning an LED on
 
-`My_workspace/host/` contains the host-side test project.
-
-Instructor-provided source code and build artifacts are intentionally excluded.
+`My_workspace/host/` contains a host-side test project.
